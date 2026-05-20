@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Shivam Kumar 👋<br>A Computer Science Engineering student skilled in Java, Python, and Full-Stack Development.<br> I build scalable web applications and AI-based systems using React, Node.js, and REST APIs. <br>Passionate about problem-solving, system design, and real-world software development
+Hi, I'm Shivam Kumar  👋<br>A Computer Science Engineering student skilled in Java, Python, and Full-Stack Development.<br> I build scalable web applications and AI-based systems using React, Node.js, and REST APIs. <br>Passionate about problem-solving, system design, and real-world software development
 
 
 ## 🌐 Socials:
